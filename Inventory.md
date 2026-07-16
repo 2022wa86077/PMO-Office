@@ -3,3 +3,4 @@
 Laptop - Available
 Monitor - Available 
 Keyboard - Available
+Mouse - Available
